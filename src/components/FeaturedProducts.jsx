@@ -35,9 +35,9 @@ const FeaturedProducts = () => {
 
  if(loading){
   return (
-    <saction className="max-w-7xl mx-auto py-14 px-6 ">
+    <section className="max-w-7xl mx-auto py-14 px-6 ">
    <p className="text-center">Loading featured products...</p>
-    </saction>
+    </section>
   )
  }
  if(error){
