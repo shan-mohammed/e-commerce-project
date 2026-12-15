@@ -271,7 +271,7 @@ const Checkout = () => {
             </div>
 
             {errorMessage && (
-              <div className="mt-5 p-3 rounded-lg bg-red-50 text-red-600 text-sm break-words">
+              <div className="mt-5 p-3 rounded-lg bg-red-50 text-red-600 text-sm wrap-break-words">
                 {errorMessage}
               </div>
             )}
